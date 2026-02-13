@@ -135,6 +135,40 @@ h3 {
   padding-left: 18px;
 }
 
+.list {
+  display: grid;
+  gap: 14px;
+}
+
+.list-item {
+  display: grid;
+  gap: 6px;
+  background: var(--card);
+  padding: 18px 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: transform 0.2s ease, border 0.2s ease;
+}
+
+.list-item span {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.list-item strong {
+  font-size: 1.05rem;
+}
+
+.list-item em {
+  color: var(--muted);
+  font-style: normal;
+}
+
+.list-item:hover {
+  transform: translateY(-2px);
+  border-color: rgba(99, 230, 190, 0.45);
+}
+
 .card a {
   color: var(--accent);
 }
